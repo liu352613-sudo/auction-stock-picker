@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01 17:31:19",
+  "generated_at": "2026-12-02 22:50:23",
   "data_source": "AkShare（集合竞价 ~09:26）",
-  "update_time": "17:31",
-  "trade_date": "2026-12-01",
+  "update_time": "22:50",
+  "trade_date": "2026-12-02",
   "params": {
     "vol_ratio_min": 3.5,
     "auction_amount_min": 3000000,
